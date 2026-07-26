@@ -1,0 +1,30 @@
+﻿  BumpBillboard.cpp
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\Utils.h(144,2): warning C4091: 'typedef ': ignored on left of 'Model' when no variable is declared
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\Utils.h(249,2): warning C4091: 'typedef ': ignored on left of 'GzTextureStruct' when no variable is declared
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\Utils.h(226,45): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\Utils.h(227,49): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\Utils.h(228,47): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\Utils.h(210,8): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\Utils.h(216,3): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\Utils.h(206,14): warning C4101: 'j': unreferenced local variable
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(82,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(257,73): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(256,73): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(255,73): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(310,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(324,6): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(338,6): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(128,8): warning C4101: 'shaderType': unreferenced local variable
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(383,44): warning C4305: '-=': truncation from 'double' to 'float'
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(384,44): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(391,44): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(414,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(418,25): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(421,20): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(423,21): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(424,19): warning C4305: '+=': truncation from 'double' to 'float'
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(445,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(589,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(596,77): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\peter\Documents\GitHub\CSCI580FinalProject\BumpBillboard.cpp(598,77): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  CS580HW5.vcxproj -> C:\Users\peter\Documents\GitHub\CSCI580FinalProject\Release\CS580HW5.exe

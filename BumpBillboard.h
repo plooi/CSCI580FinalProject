@@ -33,6 +33,6 @@ public:
 
 	virtual void BillboardDraw(GzRender* renderer);
 	
-	
+	virtual float CalculateShift(GzCoord cameraPosition);
 };
 

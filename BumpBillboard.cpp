@@ -7,6 +7,8 @@
 GzTextureStruct* theModelTexture;
 GzTextureStruct* normalTexture;
 GzTextureStruct* displacementTexture;
+
+
 int theBillboardTextureFunction(float u, float v, GzColor color)
 {
 	theModelTexture->Sample(u, v, color);
@@ -374,6 +376,94 @@ BumpBillboard* BumpBillboard::CreateFromModel(
 
 
 
+float absoluteAngleDistance(float a1, float a2)
+{
+	float diff = a1 - a2;
+	if (diff < 0) diff *= -1;
+	while (diff > 6.2831852) diff -= 6.2831852;
+	while (diff > 3.1415926) diff = 6.2831852 - diff;
+	return diff;
+
+}
+float angleDistance(float a1, float a2)
+{
+	float dist = absoluteAngleDistance(a1, a2);
+	float distDelta = absoluteAngleDistance(a1+.0001, a2);
+	if (distDelta < dist)
+	{
+		return dist;
+	}
+	else
+	{
+		return -dist;
+	}
+
+
+
+
+
+}
+
+float GetAngle(float x1, float z1, float x2, float z2)
+{
+	float dx = x2 - x1;
+	float dz = z2 - z1;
+	float angle;
+	if (dx > 0)
+	{
+		angle = atan(dz / dx);
+	}
+	else if (dx < 0)
+
+		angle = atan(dz / dx) + 3.14f;
+	else
+		if (dz > 0)
+			angle = 3.14 / 2;
+		else
+			angle = -3.14 / 2;
+	angle += 3.14 / 2;
+	return angle;
+}
+
+float BumpBillboard::CalculateShift(GzCoord cameraPosition)
+{
+
+
+	float angleToCamera = GetAngle(this->location[0], this->location[2], cameraPosition[0], cameraPosition[2]);
+
+
+	float angleDiff = angleDistance(this->yRotation, angleToCamera);
+	
+	Print("anglediff: ");
+	PrintFloat(angleDiff);
+	Print(" : ");
+	PrintFloat(angleToCamera);
+	Print(" : ");
+	PrintFloat(this->yRotation);
+	Println("");
+
+	float shift = sin(angleDiff);//should multiply by the bump mapping scale
+
+	Print("shift: ");
+	PrintFloat(shift);
+	Println("");
+	return shift*5;
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
 
 void BumpBillboard::BillboardDraw(GzRender* renderer) {
 
@@ -496,15 +586,16 @@ void BumpBillboard::BillboardDraw(GzRender* renderer) {
 
 	// rotation about middle of billboard
 
-
+	float shiftDirection = this->yRotation + 3.1415 / 2;
+	float shift = CalculateShift(renderer->m_camera.position);
 
 	for (int i = 0; i < 4; i++) {
 		rotateCoord(billboardVertices[i], rotation);
 
 		//TODO: Add coordinate translation
-		billboardVertices[i][X] += this->location[X];
+		billboardVertices[i][X] += this->location[X] + cos(shiftDirection) * shift;
 		billboardVertices[i][Y] += this->location[Y];
-		billboardVertices[i][Z] += this->location[Z];
+		billboardVertices[i][Z] += this->location[Z] + sin(shiftDirection) * shift;
 	}
 
 	//Println("_C");
@@ -575,6 +666,7 @@ void BumpBillboard::BillboardDraw(GzRender* renderer) {
 		//Println("_YY");
 
 		renderer->SetBumpMappingType(2);
+		//renderer->SetBumpMappingType(0);
 		//Println("_ZZ");
 		renderer->GzPutTriangle(3, nameListTriangle, valueListTriangle);
 		//Println("_ZZZ");

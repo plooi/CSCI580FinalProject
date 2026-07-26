@@ -23,7 +23,11 @@ static char THIS_FILE[] = __FILE__;
 #endif
 
 
-float angle = 180;
+float angle = 210;
+
+
+
+
 
 
 
@@ -440,8 +444,12 @@ int Application5::Render()
 
 
 		///if (!testOriginalRendering)
+		m_pRender[i]->SetBumpMappingScale(2);
 		billboards[billboardNum].BillboardDraw(m_pRender[i]);
 
+		Println("Bumpmapping scale ");
+		PrintFloat(m_pRender[i]->bumpMappingScale);
+		Println(" ");
 
 		Println("HIELLLLLOOO");
 
@@ -521,7 +529,7 @@ int Application5::Render()
 	strcpy(fileName, "output");
 	char buff[100];
 	//itoa((int)a, buff, 100);
-	sprintf(buff, "%d", angle);
+	sprintf(buff, "%d", (int)angle);
 	strcat(fileName, buff);
 	strcat(fileName, ".ppm");
 	Println(buff);
